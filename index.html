@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Class 8 Science - Microorganisms</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 800px;
+            margin: 20px auto;
+            padding: 20px;
+            background-color: #f4f6f9;
+            color: #333;
+        }
+        .header {
+            text-align: center;
+            background-color: #1e3a8a;
+            color: white;
+            padding: 20px;
+            border-radius: 8px;
+            margin-bottom: 25px;
+        }
+        .header h1 {
+            margin: 0;
+            font-size: 24px;
+            letter-spacing: 1px;
+        }
+        .header h2 {
+            margin: 8px 0;
+            font-size: 18px;
+            color: #facc15;
+        }
+        .header h3 {
+            margin: 5px 0 0 0;
+            font-size: 16px;
+            font-weight: normal;
+        }
+        .qa-card {
+            background-color: white;
+            padding: 20px;
+            margin-bottom: 15px;
+            border-radius: 6px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+        .question {
+            font-weight: bold;
+            font-size: 16px;
+            color: #0f172a;
+            margin-bottom: 12px;
+        }
+        .toggle-btn {
+            background-color: #2563eb;
+            color: white;
+            border: none;
+            padding: 8px 16px;
+            font-size: 14px;
+            border-radius: 4px;
+            cursor: pointer;
+            transition: background-color 0.2s;
+        }
+        .toggle-btn:hover {
+            background-color: #1d4ed8;
+        }
+        .answer {
+            display: none;
+            margin-top: 12px;
+            padding: 10px;
+            background-color: #f1f5f9;
+            border-left: 4px solid #2563eb;
+            border-radius: 2px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="header">
+        <h1>MG SAHU EDUCATION BLOG</h1>
+        <h2>9379024799</h2>
+        <h3>CLASS 8. SCIENCE QUESTIONS AND ANSWERS<br>CHAPTER MICROORGANISMS</h3>
+    </div>
+
+    <div class="qa-card">
+        <div class="question">Q. A. What do you observe about the diversity of microorganisms in nature?</div>
+        <button class="toggle-btn" onclick="toggleAnswer('ans1')">Show Answer</button>
+        <div id="ans1" class="answer">
+            Microorganisms show great diversity in structure, habitat, and functions.
+        </div>
+    </div>
+
+    <div class="qa-card">
+        <div class="question">Q. B. Where can microorganisms be commonly found around us?</div>
+        <button class="toggle-btn" onclick="toggleAnswer('ans2')">Show Answer</button>
+        <div id="ans2" class="answer">
+            They are found almost everywhere, including air, water, soil, and food.
+        </div>
+    </div>
+
+    <div class="qa-card">
+        <div class="question">Q. C. Can you name any four major types of microorganisms with examples?</div>
+        <button class="toggle-btn" onclick="toggleAnswer('ans3')">Show Answer</button>
+        <div id="ans3" class="answer">
+            Bacteria (Lactobacillus), fungi (Penicillium), protozoa (Amoeba), and algae (Nostoc).
+        </div>
+    </div>
+
+    <script>
+        function toggleAnswer(id) {
+            const answerElement = document.getElementById(id);
+            const buttonElement = answerElement.previousElementSibling;
+            
+            if (answerElement.style.display === "block") {
+                answerElement.style.display = "none";
+                buttonElement.textContent = "Show Answer";
+            } else {
+                answerElement.style.display = "block";
+                buttonElement.textContent = "Hide Answer";
+            }
+        }
+    </script>
+
+</body>
+</html>
+
